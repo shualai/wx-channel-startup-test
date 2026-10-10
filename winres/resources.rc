@@ -1,0 +1,31 @@
+// Compile from winres/ with the Windows resource compiler.
+#pragma code_page(65001)
+1 ICON "../desktop/assets/app-icon.ico"
+
+1 VERSIONINFO
+FILEVERSION 5,7,9,0
+PRODUCTVERSION 5,7,9,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "耍赖\0"
+            VALUE "FileDescription", "视频号下载引擎\0"
+            VALUE "FileVersion", "5.7.9.0\0"
+            VALUE "InternalName", "wx_channel\0"
+            VALUE "OriginalFilename", "wx_channel.exe\0"
+            VALUE "ProductName", "视频号下载工作台\0"
+            VALUE "ProductVersion", "5.7.9.0\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END

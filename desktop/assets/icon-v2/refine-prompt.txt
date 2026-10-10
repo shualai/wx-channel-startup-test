@@ -1,0 +1,9 @@
+Edit the supplied generated icon into its final desktop-ready version. Reference role: the image provides the approved geometric folded-ribbon silhouette only. Keep the rounded triangular interlocking ribbon concept and its triangular open center; do not add any objects, text, outlines, separate arrows, badges or frame.
+
+Make these precise production corrections:
+1. The continuous outer silhouette must use a solid saturated medium emerald green close to #13845D, NOT ivory or white. Use a light jade #82DBAA only for the smaller inner fold. Make the emerald portion dominant, approximately 75 percent of the visible symbol. This must remain readable on both white Explorer backgrounds and dark Windows wallpaper.
+2. Scale the single emblem up to occupy about 80 percent of the square canvas width and height. Center it optically. Remove the excessive empty border of the reference.
+3. Use a genuinely transparent PNG background outside and inside the open triangular counter. It must have perfectly clean antialiased alpha edges, no white fringe, no stray pixels or colored specks anywhere in the empty space. No black or green rectangular background.
+4. Simplify the folding to exactly two flat broad color surfaces. No color gradients, no paper texture, no shadow, no lighting, no bevel or pseudo-3D. Keep the geometry restrained, bold, smooth, and professional.
+
+Output one clean final square app icon PNG, straight-on and flat, designed to stay recognizable at 24px and 32px. Preserve the simple abstract identity rather than turning it into a literal video-player icon. No presentation sheet, mockup, margin labels, watermark, border or lettering.

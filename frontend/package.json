@@ -1,0 +1,23 @@
+{
+  "name": "wx-channel-studio",
+  "version": "1.0.0",
+  "author": "耍赖",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open /studio.html",
+    "build": "vite build",
+    "test": "node --test tests/*.test.js",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "dependencies": {
+    "vue": "3.5.43"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.0.9",
+    "vite": "8.3.0"
+  }
+}

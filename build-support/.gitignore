@@ -1,0 +1,6 @@
+toolchain/
+*.exe
+*.zip
+*.7z
+*.log
+build-records/

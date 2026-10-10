@@ -1,0 +1,7 @@
+Create the FINAL application icon using the supplied image ONLY as the reference for the green abstract folded-ribbon silhouette. The gray checkerboard in that reference is an unwanted rendering artifact: REMOVE IT COMPLETELY.
+
+This output must be an OPAQUE icon with a perfectly solid, edge-to-edge very dark jade background, RGB #073E30. Absolutely no transparency, no simulated transparency, no checkerboard, no pattern, no texture, no gray pixels in the background. The whole square canvas is the icon itself.
+
+Place one large, centered, simple abstract rounded triangular folded-ribbon emblem on that solid background. Its silhouette should occupy about 76% of the square canvas. Preserve the reference's broad, soft, interlocking geometric form and triangular negative space. Recolor the main outward ribbon surface to fresh light jade #86E4B6 and the secondary folded surface to a calm medium emerald #22A478. Only two flat color surfaces, no white surface. The interior triangular negative space uses the exact same solid dark jade as the outer background. Strong balance and visual contrast at 24px and 32px.
+
+Style: minimal professional geometric logo, immaculate precise edges, vector-like flat graphic artwork, confidently thick shapes, no perspective, no gradients, no lighting or shadows, no 3D paper texture. No text, lettering, watermark, decorative border, literal download arrow, separate play button, mockup, multiple icons or presentation sheet. Deliver one finished square PNG with a solid dark jade background filling every edge and corner.

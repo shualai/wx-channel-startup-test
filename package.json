@@ -1,7 +1,0 @@
-{
-  "name": "workbench-windows-startup-test",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": { "test": "node test-startup.cjs" },
-  "devDependencies": { "playwright": "1.63.0" }
-}
